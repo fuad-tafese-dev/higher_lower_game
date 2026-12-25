@@ -4,11 +4,11 @@ This is my Day 14 Python project — a Higher or Lower game about Instagram foll
 
 If I am right, my score goes up and the winner stays on as option A against a new account. If I am wrong, the game ends and shows my final score. It is simple, but it is surprisingly hard to get a long streak.
 
-The account data is in `game_data.py` as a list of dictionaries, and the ASCII logo and VS art are in `art.py`. This project was good practice for working with dictionaries and keeping a game loop running.
+This project was good practice for working with dictionaries and keeping a game loop running. One honest note: the script imports the account data from `game_data.py` and the ASCII art from `art.py`, but I did not upload those two files, so they need to be added before the game will run.
 
 ## How to run it
 
-You need Python:
+You need Python, plus the missing `game_data.py` and `art.py` files next to the script:
 
 ```
 python day_14_project.py
